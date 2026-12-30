@@ -220,17 +220,16 @@
     color: var(--text-primary);
   }
 
-  .brand-emblem {
+  .brand-icon {
     flex-shrink: 0;
-    inline-size: 42px;
-    block-size: 42px;
-    display: grid;
-    place-items: center;
+    inline-size: 46px;
+    block-size: 46px;
+    display: block;
+    object-fit: cover;
     border-radius: 12px;
     corner-shape: squircle;
-    background: linear-gradient(135deg, var(--accent-red) 0%, #b81226 100%);
-    border: 1.5px solid rgba(255, 224, 77, 0.75);
-    box-shadow: 0 0 18px rgba(245, 41, 61, 0.35);
+    border: 1.5px solid var(--border-strong);
+    box-shadow: 0 0 18px rgba(61, 230, 255, 0.3);
   }
 
   .brand-text {
@@ -353,7 +352,7 @@
 
   .meta-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    grid-template-columns: minmax(270px, 1.4fr) repeat(2, minmax(150px, 1fr));
     gap: 12px;
     padding: 14px;
     background-color: var(--bg-elevated);
@@ -469,6 +468,10 @@
     padding-block: 16px;
     padding-inline: 16px;
   }
+
+  .meta-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (forced-colors: active) {
@@ -495,7 +498,7 @@
   .doc-section,
   .sec-num,
   .nav-pill,
-  .brand-emblem,
+  .brand-icon,
   .hero-eyebrow,
   code {
     border: 1px solid ButtonBorder;
